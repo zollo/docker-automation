@@ -3,7 +3,7 @@
 ############################################################
 # Automation toolbox: Ansible + Terraform in one container #
 ############################################################
-FROM python:3.12-slim AS base
+FROM python:3.15-slim AS base
 
 # Version of Terraform to bake into the image. Override at build time:
 #   docker build --build-arg TERRAFORM_VERSION=1.10.5 .
