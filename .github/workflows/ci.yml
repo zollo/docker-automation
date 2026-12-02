@@ -72,7 +72,7 @@ jobs:
 
       # Build a single-arch image first, load it locally, and smoke test it.
       - name: Build image for testing
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           load: true
@@ -99,7 +99,7 @@ jobs:
       # Publish multi-arch image on pushes/tags (never on PRs).
       - name: Build and push
         if: github.event_name != 'pull_request'
-        uses: docker/build-push-action@v6
+        uses: docker/build-push-action@v7
         with:
           context: .
           platforms: linux/amd64,linux/arm64
